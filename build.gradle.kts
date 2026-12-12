@@ -61,7 +61,7 @@ dependencies {
     compileOnly("net.dzikoysk.funnyguilds:plugin:5.0.1-SNAPSHOT") {
         isTransitive = false
     }
-    compileOnly("com.github.SkriptLang:Skript:2.17.1") {
+    compileOnly("com.github.SkriptLang:Skript:2.17.2") {
         isTransitive = false
     }
 }
